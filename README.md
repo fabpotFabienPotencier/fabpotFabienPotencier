@@ -17,28 +17,28 @@ What I Build
 - SaaS & Automation — Operational tools, lead workflows, dashboards and business software.
 - Business Platforms — Booking, hospitality, restaurant and customer-facing digital experiences.
 
-Technology Stack
+Tech Stack
 
 Languages
 
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-"PHP" (https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=black)
+"Python" (https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
+"PHP" (https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 
 Frontend & Backend
 
-"React" (https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-"Next.js" (https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)
-"Node.js" (https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-"Laravel" (https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-"FastAPI" (https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+"React" (https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+"Next.js" (https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white)
+"Node.js" (https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
+"Laravel" (https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
+"FastAPI" (https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 
 Infrastructure & Tools
 
-"PostgreSQL" (https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-"Docker" (https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-"Linux" (https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111111)
+"PostgreSQL" (https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+"Docker" (https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+"Git" (https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+"Linux" (https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
 Selected Projects
 
